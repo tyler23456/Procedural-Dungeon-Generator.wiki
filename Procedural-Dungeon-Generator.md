@@ -13,7 +13,20 @@
 
 ## How to use
 * navigate to the "Generators" folder from the "Assets" folder.  You will find a script called "BaseProfile".  Attach it to an empty gameobject in the scene.
-* navigate
+* navigate to the "Resources" folder from the "Assets" folder.  You will see four empty folders: "Ceilings", "Corners", "Floors", "Walls".  Place the appropriate prefabs (at least one for each folder) into its corresponding folder.
+* The Script called "BaseProfile" has a set of fields to help tweak the generator to suit common needs of a tile based system.  The following are a description of these fields:
+Position: the starting position of the generator in world coordinates.
+Size: the size of the dungeon in world coordinates.
+Minimum Room Size: the minimum size that a all rooms are allowed to be.
+Room Minimum Offset: the border shrinkage that occurs along the top left corner.
+Room Maximum Offset: the border shrinkage that occurs along the bottom right corner.
+Shortest Side Minimum:
+Shortest Side Maximum:
+Longest Side Minimum:
+Longest Side Maximum:
+
+
+
 
 * The following images are from the current version of the terrain generator that is using user assets.
 ![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Terrain-Generation/blob/main/Diagrams/pic1.png)
