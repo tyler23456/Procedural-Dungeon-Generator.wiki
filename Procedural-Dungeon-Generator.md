@@ -21,8 +21,11 @@ the starting position of the generator in world coordinates.
 -Size: 
 the size of the dungeon in world coordinates.
 
+-Tile Length
+the length of each tile.  This value dictates how far apart the floors, walls, ceilings, and corners will be from each other. 
+
 -Minimum Room Size: 
-the minimum size that a all rooms are allowed to be.
+the minimum size that all rooms are rooms are not allowed to be smaller than.
 
 -Room Minimum Offset: 
 the border shrinkage that occurs along the top left corner.
@@ -63,7 +66,7 @@ you have the option of choosing different wall tiles for the same room.  This fi
 -ceiling variability: 
 you have the option of choosing different ceiling tiles for the same room.  This field controls how many different tiles any single room will use from the "Ceilings" folder.  This number should not exceed the amount of prefabs in the "Ceilings" folder.
 
-
+Tile Offset in Tile Instantiator: Tile Offset is a adjustment
 
 
 
