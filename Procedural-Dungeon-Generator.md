@@ -16,7 +16,7 @@
 * The Script called "BaseProfile" has a set of fields to help tweak the generator to suit common needs of a tile based system.  The following are a description of these fields:
 
 -Position: 
--the starting position of the generator in world coordinates.
+the starting position of the generator in world coordinates.
 
 -Size: 
 the size of the dungeon in world coordinates.
@@ -61,7 +61,9 @@ you have the option of choosing different floor tiles for the same room.  This f
 you have the option of choosing different wall tiles for the same room.  This field controls how many different tiles any single room will use from the "Walls" folder.  This number should not exceed the amount of prefabs in the "Walls" folder.
 
 -ceiling variability: 
-you have the option of choosing different floor tiles for the same room.  This field controls how many different tiles any single room will use from the "Floors" folder.  This number should not exceed the amount of prefabs in the "Corners" folder.
+you have the option of choosing different ceiling tiles for the same room.  This field controls how many different tiles any single room will use from the "Ceilings" folder.  This number should not exceed the amount of prefabs in the "Ceilings" folder.
+
+
 
 
 
