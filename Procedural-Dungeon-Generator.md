@@ -1,11 +1,10 @@
-
 ## Video Demonstration of the Project
 * [https://www.youtube.com/watch?v=6KuTQcIwJwY&t=37s](https://www.youtube.com/watch?v=6KuTQcIwJwY&t=37s)
 * [https://www.youtube.com/watch?v=X9jiuh2B890](https://www.youtube.com/watch?v=X9jiuh2B890)
 
 ## Uses of this generator
 * Developers that need a quick and easy Dungeon generator to test out game mechanics or need to generate a basic layout: walls, floor, ceiling, corners, as a starting point.
-* The download does not contain any prefabs.  However, you can drag your own prefabs into the folder labeled "Resources" and then place them into the appropriate subfolders: "Walls", Floors, Ceilings, Corners.
+* The download does not contain any prefabs.  However, you can drag your own prefabs into the folder labeled "Resources" and then place them into the appropriate subfolders: "Walls", "Floors", "Ceilings", "Corners".
 
 ## How it works
 * The generator is a tile-based system, using "room first" binary space partitioning to divide up the rooms.  A corridor is then calculated to each room's center from the nearest available room's center.  
