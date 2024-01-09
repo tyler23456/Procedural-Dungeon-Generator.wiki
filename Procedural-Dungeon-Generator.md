@@ -41,7 +41,12 @@
 
 -Floors Folder, Ceilings Folder, Walls Folder, Corners Folder: these reference the folder names that are in the "Resources" folder.  Only use this if you decide the change the names of those folders.  It is recommended to leave this alone.
 
--floor variability: 
+-floor variability: you have the option of choosing different floor tiles for the same room.  This field controls how many different tiles any single room will use from the "Floors" folder.  This number should not exceed the amount of prefabs in the "Floors" folder.
+
+-wall variability: you have the option of choosing different wall tiles for the same room.  This field controls how many different tiles any single room will use from the "Walls" folder.  This number should not exceed the amount of prefabs in the "Walls" folder.
+
+-ceiling variability: you have the option of choosing different floor tiles for the same room.  This field controls how many different tiles any single room will use from the "Floors" folder.  This number should not exceed the amount of prefabs in the "Corners" folder.
+
 
 
 
