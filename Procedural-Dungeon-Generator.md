@@ -37,7 +37,9 @@
 
 -Delete: delete the dungeon that has already been generated.
 
--Walls Occupy Corners: some tile based systems (especially in 3-dimensional tile systems) may need corners and side walls to occupy the same tile space.  Check this box to enable that feature.
+-Walls Occupy Corners: some tile based systems (especially in 3-dimensional tile systems) need corners and walls to occupy the same tile space.  Check this box to enable that feature.
+
+-Floors Folder, Ceilings Folder, Walls Folder, Corners Folder: 
 
 
 
