@@ -8,8 +8,12 @@
 * The download does not contain any prefabs.  However, you can drag your own prefabs into the folder labeled "Resources" and then place them into the appropriate subfolders: "Walls", Floors, Ceilings, Corners.
 
 ## How it works
-* The generator is a tile-based system, using "room first" binary space partitioning to divide up the rooms.  A corridor is then calculated to each room's center from the nearest available room's center.  Every position on the f
-* 
+* The generator is a tile-based system, using "room first" binary space partitioning to divide up the rooms.  A corridor is then calculated to each room's center from the nearest available room's center.  
+* Every position that will be occupied by gameobject is stored in a series of hashsets which is optimal for avoiding duplicates, calculating overlaps and calculating exceptions.
+
+## How to use
+* navigate to the "Generators" folder from the "Assets" folder.  You will find a script called "BaseProfile".  Attach it to an empty gameobject in the scene.
+* navigate
 
 * The following images are from the current version of the terrain generator that is using user assets.
 ![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Terrain-Generation/blob/main/Diagrams/pic1.png)
