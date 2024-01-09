@@ -16,7 +16,7 @@
 * The Script called "BaseProfile" has a set of fields to help tweak the generator to suit common needs of a tile based system.  The following are a description of these fields:
 
 -Position: 
-the starting position of the generator in world coordinates.
+-the starting position of the generator in world coordinates.
 
 -Size: 
 the size of the dungeon in world coordinates.
