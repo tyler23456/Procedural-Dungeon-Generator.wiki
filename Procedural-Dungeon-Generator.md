@@ -39,7 +39,9 @@
 
 -Walls Occupy Corners: some tile based systems (especially in 3-dimensional tile systems) need corners and walls to occupy the same tile space.  Check this box to enable that feature.
 
--Floors Folder, Ceilings Folder, Walls Folder, Corners Folder: 
+-Floors Folder, Ceilings Folder, Walls Folder, Corners Folder: these reference the folder names that are in the "Resources" folder.  Only use this if you decide the change the names of those folders.  It is recommended to leave this alone.
+
+-floor variability: 
 
 
 
