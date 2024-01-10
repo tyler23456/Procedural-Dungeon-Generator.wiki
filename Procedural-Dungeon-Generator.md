@@ -19,66 +19,67 @@
 * Position: 
 the starting position of the generator in world coordinates.
 
--Size: 
+### Size: 
 the size of the dungeon in world coordinates.
 
--Tile Length
+### Tile Length
 the length of each tile.  This value dictates how far apart the floors, walls, ceilings, and corners will be from each other. 
 
--Minimum Room Size: 
+### Minimum Room Size: 
 the minimum size that all rooms are rooms are not allowed to be smaller than.
 
--Room Minimum Offset: 
+### Room Minimum Offset: 
 the border shrinkage that occurs along the top left corner.
 
--Room Maximum Offset: 
+### Room Maximum Offset: 
 the border shrinkage that occurs along the bottom right corner.
 
--Shortest Side Minimum: 
+### Shortest Side Minimum: 
 the minimum size of the shortest side of the room.
 
--Shortest Side Maximum: 
+### Shortest Side Maximum: 
 the maximum size of the shortest side of the room.
 
--Longest Side Minimum: 
+### Longest Side Minimum: 
 the minimum size of the longest side of the room.
 
--Longest Side Maximum: 
+### Longest Side Maximum: 
 the maximum size of the longest side of the room.
 
--Generate: 
+### Generate: 
 click this when you are ready to generate the dungeon.  Keep in mind that any preexisting dungeon will be overwritten.
 
--Delete: 
+### Delete: 
 delete the dungeon that has already been generated.
 
--Walls Occupy Corners: 
+### Walls Occupy Corners: 
 some tile based systems (especially in 3-dimensional tile systems) need corners and walls to occupy the same tile space.  Check this box to enable that feature.
 
--Floors Folder, Ceilings Folder, Walls Folder, Corners Folder: 
+### Floors Folder, Ceilings Folder, Walls Folder, Corners Folder: 
 these reference the folder names that are in the "Resources" folder.  Only use this if you decide the change the names of those folders.  It is recommended to leave this alone.
 
--floor variability: 
+### floor variability: 
 you have the option of choosing different floor tiles for the same room.  This field controls how many different tiles any single room will use from the "Floors" folder.  This number should not exceed the amount of prefabs in the "Floors" folder.
 
--wall variability: 
+### wall variability: 
 you have the option of choosing different wall tiles for the same room.  This field controls how many different tiles any single room will use from the "Walls" folder.  This number should not exceed the amount of prefabs in the "Walls" folder.
 
--ceiling variability:
+### ceiling variability:
 you have the option of choosing different ceiling tiles for the same room.  This field controls how many different tiles any single room will use from the "Ceilings" folder.  This number should not exceed the amount of prefabs in the "Ceilings" folder.
 
-Offsets: offsets are a global adjustment of all the tiles of a certain group (left walls, ceiling, floor, etc.)  This is used to help compensate for different modular prefab systems with varying pivots.
+## Offsets: 
+offsets are a global adjustment of all the tiles of a certain group (left walls, ceiling, floor, etc.)  This is used to help compensate for different modular prefab systems with varying pivots.
 
-* Tile Instantiator Offsets:
+### Tile Instantiator Offsets:
 -Tile Offset: Tile Offset is an adjustment (of the floors and ceilings) in grid coordinates that offset the tile.  This is used to help compensate for modular prefab assets with varying pivots.
 
-* Wall Instantiator Offsets:
+### Wall Instantiator Offsets:
 -Forward Wall Offset: the walls facing the forward side of the dungeon in world orientation.
 back Wall Offset: the walls facing the back side of the dungeon in world orientation.
 left Wall Offset: the walls facing the left side of the dungeon in world orientation.
 right Wall Offset: the walls facing the right side of the dungeon in world orientation.
 
-* Corner Instantiator Offsets:
+### Corner Instantiator Offsets:
 -Forward Left Corner Offset: the corners facing the forward left corner of the dungeon in world orientation.
 Forward Right Corner Offset: the corners facing the forward right corner of the dungeon in world orientation.
 Back Left Corner Offset: the corners facing the back left corner of the dungeon in world orientation.
@@ -86,11 +87,11 @@ Back Right Corner Offset: the corners facing the back right corner of the dungeo
 
 
 
-* The following images are from the current version of the terrain generator that is using user assets.
+### The following images are from the current version of the terrain generator that is using user assets.
 ![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Terrain-Generation/blob/main/Diagrams/pic1.png)
 ![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Terrain-Generation/blob/main/Diagrams/pic2.png)
 
-* The following images are from older versions of the terrain generator, which will require some value manipulation in the code to achieve. 
+### The following images are from older versions of the terrain generator, which will require some value manipulation in the code to achieve. 
 ![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Terrain-Generation/blob/main/Diagrams/UnityDetail11.png)
 ![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Terrain-Generation/blob/main/Diagrams/UnityDetail20.png)
 ![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Terrain-Generation/blob/main/Diagrams/UnityDetail22.png)
