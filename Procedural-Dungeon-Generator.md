@@ -15,9 +15,9 @@
 * navigate to the "Resources" folder from the "Assets" folder.  You will see four empty folders: "Ceilings", "Corners", "Floors", "Walls".  Place the appropriate prefabs (at least one for each folder) into its corresponding folder.
 * The Script called "BaseProfile" has a set of fields to help tweak the generator to suit common needs of a tile based system.
 
-# Fields Description
-* Position: 
-the starting position of the generator in world coordinates.
+# Field Descriptions
+### Position: 
+* the starting position of the generator in world coordinates.
 
 ### Size: 
 the size of the dungeon in world coordinates.
