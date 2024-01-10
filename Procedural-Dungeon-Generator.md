@@ -13,8 +13,9 @@
 ## How to use
 * navigate to the "Generators" folder from the "Assets" folder.  You will find a script called "BaseProfile".  Attach it to an empty gameobject in the scene.
 * navigate to the "Resources" folder from the "Assets" folder.  You will see four empty folders: "Ceilings", "Corners", "Floors", "Walls".  Place the appropriate prefabs (at least one for each folder) into its corresponding folder.
-* The Script called "BaseProfile" has a set of fields to help tweak the generator to suit common needs of a tile based system.  The following are a description of these fields:
+* The Script called "BaseProfile" has a set of fields to help tweak the generator to suit common needs of a tile based system.
 
+# Fields Description
 * Position: 
 the starting position of the generator in world coordinates.
 
