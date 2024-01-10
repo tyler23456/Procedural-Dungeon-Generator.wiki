@@ -16,7 +16,7 @@
 * The Script called "BaseProfile" has a set of fields to help tweak the generator to suit common needs of a tile based system.
 
 # Field Descriptions
-![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Dungeon-Generator/tree/main/Screenshots/Screenshot6.png)
+![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Dungeon-Generator/blob/main/Screenshots/Screenshot6.png)
 
 ### Position: 
 the starting position of the generator in world coordinates.
@@ -90,12 +90,12 @@ Back Right Corner Offset: the corners facing the back right corner of the dungeo
 
 
 * The following images are from the current version of the terrain generator that is using user assets.
-![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Dungeon-Generator/tree/main/Screenshots/Screenshot1.png)
+![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Dungeon-Generator/blob/main/Screenshots/Screenshot1.png)
 
-![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Dungeon-Generator/tree/main/Screenshots/Screenshot2.png)
-![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Dungeon-Generator/tree/main/Screenshots/Screenshot3.png)
-![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Dungeon-Generator/tree/main/Screenshots/Screenshot4.png)
-![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Dungeon-Generator/tree/main/Screenshots/Screenshot5.png)
+![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Dungeon-Generator/blob/main/Screenshots/Screenshot2.png)
+![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Dungeon-Generator/blob/main/Screenshots/Screenshot3.png)
+![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Dungeon-Generator/blob/main/Screenshots/Screenshot4.png)
+![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Dungeon-Generator/blob/main/Screenshots/Screenshot5.png)
 
 
 
