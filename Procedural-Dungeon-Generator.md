@@ -63,13 +63,14 @@ you have the option of choosing different floor tiles for the same room.  This f
 -wall variability: 
 you have the option of choosing different wall tiles for the same room.  This field controls how many different tiles any single room will use from the "Walls" folder.  This number should not exceed the amount of prefabs in the "Walls" folder.
 
--ceiling variability: 
+-ceiling variability:
 you have the option of choosing different ceiling tiles for the same room.  This field controls how many different tiles any single room will use from the "Ceilings" folder.  This number should not exceed the amount of prefabs in the "Ceilings" folder.
 
-Tile Offset in the Tile Instantiator: Tile Offset is an adjustment (of the floors and ceilings) in grid coordinates that offset the tile.  This is used to help compensate for modular prefab assets with varying pivots.
+Tile Instantiator:
+Tile Offset: Tile Offset is an adjustment (of the floors and ceilings) in grid coordinates that offset the tile.  This is used to help compensate for modular prefab assets with varying pivots.
 
-Tile offset in the 
-
+Wall Instantiator Offsets:
+Forward Wall Offset: the walls facing the forward side of the dungeon in world orientation.
 
 
 
