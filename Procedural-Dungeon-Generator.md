@@ -16,7 +16,7 @@
 * The Script called "BaseProfile" has a set of fields to help tweak the generator to suit common needs of a tile based system.
 
 # Field Descriptions
-![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Dungeon-Generator/blob/main/Screenshots/Screenshot6.png)
+![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Dungeon-Generator/blob/main/Screenshots/Screenshot6_1.png)
 
 ### Position: 
 the starting position of the generator in world coordinates.
