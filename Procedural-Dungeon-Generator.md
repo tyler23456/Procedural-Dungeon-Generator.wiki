@@ -25,6 +25,7 @@ the starting position of the generator in world coordinates.
 ### Size: 
 the size of the dungeon in world coordinates.
 
+## Other Fields:
 ### Tile Length
 the length of each tile.  This value dictates how far apart the floors, walls, ceilings, and corners will be from each other. 
 
