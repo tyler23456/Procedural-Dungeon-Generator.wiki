@@ -66,14 +66,22 @@ you have the option of choosing different wall tiles for the same room.  This fi
 -ceiling variability:
 you have the option of choosing different ceiling tiles for the same room.  This field controls how many different tiles any single room will use from the "Ceilings" folder.  This number should not exceed the amount of prefabs in the "Ceilings" folder.
 
-Tile Instantiator:
-Tile Offset: Tile Offset is an adjustment (of the floors and ceilings) in grid coordinates that offset the tile.  This is used to help compensate for modular prefab assets with varying pivots.
+Offsets: offsets are a global adjustment of all the tiles of a certain group (left walls, ceiling, floor, etc.)  This is used to help compensate for different modular prefab systems with varying pivots.
 
-Wall Instantiator Offsets:
-Forward Wall Offset: the walls facing the forward side of the dungeon in world orientation.
+* Tile Instantiator Offsets:
+-Tile Offset: Tile Offset is an adjustment (of the floors and ceilings) in grid coordinates that offset the tile.  This is used to help compensate for modular prefab assets with varying pivots.
 
+* Wall Instantiator Offsets:
+-Forward Wall Offset: the walls facing the forward side of the dungeon in world orientation.
+back Wall Offset: the walls facing the back side of the dungeon in world orientation.
+left Wall Offset: the walls facing the left side of the dungeon in world orientation.
+right Wall Offset: the walls facing the right side of the dungeon in world orientation.
 
-
+* Corner Instantiator Offsets:
+-Forward Left Corner Offset: the corners facing the forward left corner of the dungeon in world orientation.
+Forward Right Corner Offset: the corners facing the forward right corner of the dungeon in world orientation.
+Back Left Corner Offset: the corners facing the back left corner of the dungeon in world orientation.
+Back Right Corner Offset: the corners facing the back right corner of the dungeon in world orientation.
 
 
 
