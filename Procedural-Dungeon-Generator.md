@@ -72,7 +72,7 @@ you have the option of choosing different wall tiles for the same room.  This fi
 you have the option of choosing different ceiling tiles for the same room.  This field controls how many different tiles any single room will use from the "Ceilings" folder.  This number should not exceed the amount of prefabs in the "Ceilings" folder.
 
 ## Offsets: 
-offsets are a global adjustment of all the tiles of a certain group (left walls, ceiling, floor, etc.)  This is used to help compensate for different modular prefab systems with varying pivots.
+offsets are a global adjustment of all the tiles of a certain group (left-side walls, ceiling, floor, etc.)  This is used to help compensate for different modular prefab systems with varying pivots.
 
 ### Tile Instantiator Offsets:
 -Tile Offset: Tile Offset is an adjustment (of the floors and ceilings) in grid coordinates that offset the tile.  This is used to help compensate for modular prefab assets with varying pivots.
