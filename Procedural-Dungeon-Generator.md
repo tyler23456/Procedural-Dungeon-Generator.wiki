@@ -17,7 +17,7 @@
 
 # Field Descriptions
 ### Position: 
-* the starting position of the generator in world coordinates.
+the starting position of the generator in world coordinates.
 
 ### Size: 
 the size of the dungeon in world coordinates.
