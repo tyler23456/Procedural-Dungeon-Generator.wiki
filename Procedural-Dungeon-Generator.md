@@ -10,6 +10,8 @@
 * The generator is a tile-based system, using "room first" binary space partitioning to divide up the rooms.  A corridor is then calculated to each room's center from the nearest available room's center.  
 * Every position that will be occupied by gameobject is stored in a series of hashsets which is optimal for avoiding duplicates, calculating overlaps and calculating exceptions.
 
+![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Dungeon-Generator/blob/main/Screenshots/Screenshot1.png)
+
 ## How to use
 * navigate to the "Generators" folder from the "Assets" folder.  You will find a script called "BaseProfile".  Attach it to an empty gameobject in the scene.
 * navigate to the "Resources" folder from the "Assets" folder.  You will see four empty folders: "Ceilings", "Corners", "Floors", "Walls".  Place the appropriate prefabs (at least one for each folder) into its corresponding folder.
@@ -91,7 +93,6 @@ Back Right Corner Offset: the corners facing the back right corner of the dungeo
 
 
 ## Screenshots
-![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Dungeon-Generator/blob/main/Screenshots/Screenshot1.png)
 ![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Dungeon-Generator/blob/main/Screenshots/Screenshot2.png)
 ![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Dungeon-Generator/blob/main/Screenshots/Screenshot3.png)
 ![Procedural Terrain Generator ](https://github.com/tyler23456/Procedural-Dungeon-Generator/blob/main/Screenshots/Screenshot4.png)
